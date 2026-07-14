@@ -1,118 +1,52 @@
+# 👋 Hey, I'm an AI Engineer
+
 <div align="center">
-
-<br/>
-<br/>
-<br/>
-
-<!-- ============ HERO GIF ============ -->
-<img width="100%" src="pixel_city_hero.gif" alt="Pixel City Night - Animated Hero"/>
-
-<br/>
-<br/>
-
-<!-- ============ CREATIVE TYPING ANIMATION ============ -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1000&color=FFFFFF&vCenter=true&random=false&width=600&lines=hii+im+jiya+naz" alt="Typing SVG" /></a>
-
-<br/>
-<br/>
-
-<!-- ============ BUTTONS ============ -->
-<div align="center">
-
-[💜 Portfolio](https://your-portfolio.com) &nbsp;&nbsp;
-[📄 Resume](https://your-resume.com) &nbsp;&nbsp;
-[📧 Email Me](mailto:your-email@example.com) &nbsp;&nbsp;
-[💼 LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN) &nbsp;&nbsp;
-[⭐ Follow](https://github.com/jiyanaz1325-pixel)
-
-</div>
-
-<br/>
-
-<!-- ============ PROFILE STATS ============ -->
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=jiyanaz1325-pixel&label=Profile%20Views&color=4A5568&style=flat-square" alt="Profile Views"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/jiyanaz1325-pixel?style=flat-square&color=4A5568" alt="Followers"/>
-
-</div>
+  
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems;ML+%7C+LLMs+%7C+Deep+Learning;Turning+Ideas+into+AI-Powered+Solutions)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 About Me
 
-> A passionate learner exploring the world of **Software Development**, **Java**, and **Web Technologies**. I believe in writing clean code and solving real-world problems. Currently diving deep into **Spring Boot**, **React**, and **Cloud Computing**.
+I'm a passionate AI Engineer crafting intelligent systems that solve real-world problems. With expertise in machine learning, large language models, and deep learning, I transform complex data into actionable insights. I'm excited about pushing the boundaries of AI and building products that make a difference.
 
-| | |
-|---|---|
-| 🌱 **Currently Learning** | Spring Boot, React, DSA |
-| 🎯 **Goal** | Become a skilled Software Engineer |
-| 💡 **Interests** | Full Stack Development, Problem Solving, Open Source |
-| 📍 **Location** | India 🇮🇳 |
-
----
-
-## ⚙️ Tech Stack
-
-### Programming Languages
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css" />
-</div>
-
-### Frontend
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap,react" />
-</div>
-
-### Backend
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,nodejs,spring" />
-</div>
-
-### Database
-<div align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</div>
-
-### Tools & Platforms
-<div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman" />
-</div>
+- 🧠 **Specializing in:** LLMs, Computer Vision, NLP, RAG Systems
+- 🔬 **Curious about:** Multimodal AI, Prompt Engineering, Model Optimization
+- 💻 **Tech Stack:** Python, TensorFlow, PyTorch, Transformers, FastAPI
+- 🌐 **Currently exploring:** Agent-based systems & AI infrastructure
+- 📊 **Open to:** Collaborations on cutting-edge AI projects
 
 ---
 
-## 📂 Projects
+## 💡 Tech Stack
 
-### Project 1: E-Commerce Platform
-*A full-stack e-commerce solution with Java backend and React frontend.*
+<div align="center">
 
-**Tech:** Java · Spring Boot · React · MySQL
+### Languages & Core
+![Python](https://img.shields.io/badge/Python-00D9FF?style=for-the-badge&logo=python&logoColor=000)
+![JavaScript](https://img.shields.io/badge/JavaScript-00D9FF?style=for-the-badge&logo=javascript&logoColor=000)
+![SQL](https://img.shields.io/badge/SQL-00D9FF?style=for-the-badge&logo=postgresql&logoColor=000)
 
-[![GitHub](https://img.shields.io/badge/View%20Code-4A5568?style=flat-square&logo=github)](https://github.com/jiyanaz1325-pixel/PROJECT-1)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-5A6A78?style=flat-square&logo=vercel)](https://project-1-live.com)
+### ML & AI Frameworks
+![PyTorch](https://img.shields.io/badge/PyTorch-00D9FF?style=for-the-badge&logo=pytorch&logoColor=000)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-00D9FF?style=for-the-badge&logo=tensorflow&logoColor=000)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-00D9FF?style=for-the-badge&logo=huggingface&logoColor=000)
+![Scikit Learn](https://img.shields.io/badge/Scikit%20Learn-00D9FF?style=for-the-badge&logo=scikitlearn&logoColor=000)
 
----
+### Data & Cloud
+![Pandas](https://img.shields.io/badge/Pandas-00D9FF?style=for-the-badge&logo=pandas&logoColor=000)
+![NumPy](https://img.shields.io/badge/NumPy-00D9FF?style=for-the-badge&logo=numpy&logoColor=000)
+![AWS](https://img.shields.io/badge/AWS-00D9FF?style=for-the-badge&logo=amazon-aws&logoColor=000)
+![GCP](https://img.shields.io/badge/GCP-00D9FF?style=for-the-badge&logo=google-cloud&logoColor=000)
 
-### Project 2: Task Management System
-*A productivity app with real-time updates and authentication.*
+### Tools & Deployment
+![Docker](https://img.shields.io/badge/Docker-00D9FF?style=for-the-badge&logo=docker&logoColor=000)
+![FastAPI](https://img.shields.io/badge/FastAPI-00D9FF?style=for-the-badge&logo=fastapi&logoColor=000)
+![Git](https://img.shields.io/badge/Git-00D9FF?style=for-the-badge&logo=git&logoColor=000)
 
-**Tech:** Java · Spring Boot · React · MongoDB
-
-[![GitHub](https://img.shields.io/badge/View%20Code-4A5568?style=flat-square&logo=github)](https://github.com/jiyanaz1325-pixel/PROJECT-2)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-5A6A78?style=flat-square&logo=vercel)](https://project-2-live.com)
-
----
-
-### Project 3: Weather Dashboard
-*Real-time weather app with a clean, responsive interface.*
-
-**Tech:** JavaScript · React · HTML · CSS · Weather API
-
-[![GitHub](https://img.shields.io/badge/View%20Code-4A5568?style=flat-square&logo=github)](https://github.com/jiyanaz1325-pixel/PROJECT-3)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-5A6A78?style=flat-square&logo=vercel)](https://project-3-live.com)
+</div>
 
 ---
 
@@ -120,41 +54,129 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jiyanaz1325-pixel&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=4A5568&icon_color=4A5568&text_color=4A5568" alt="GitHub Stats" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=58A6FF&border_color=30363D)
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiyanaz1325-pixel&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=4A5568&text_color=4A5568" alt="Top Languages" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=58A6FF&border_color=30363D&layout=compact)
 
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=jiyanaz1325-pixel&theme=default&hide_border=true&background=FFFFFF&ring=4A5568&fire=8B5CF6&currStreakLabel=4A5568" alt="GitHub Streak" />
-
-<br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=jiyanaz1325-pixel&theme=minimal&bg_color=FFFFFF&color=4A5568&line=8B5CF6&point=6B7280&hide_border=true" alt="Activity Graph" />
-
-<br/>
-
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=jiyanaz1325-pixel&theme=flat&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub Trophy" />
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakNum=00D9FF&sideNums=58A6FF&dates=58A6FF&currStreakLabel=00D9FF&border=30363D)
 
 </div>
 
-## 🔗 Connect With Me
+---
+
+## 🔥 Featured Projects
 
 <div align="center">
 
-[LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN) &nbsp;•&nbsp;
-[GitHub](https://github.com/jiyanaz1325-pixel) &nbsp;•&nbsp;
-[Instagram](https://instagram.com/YOUR-INSTAGRAM) &nbsp;•&nbsp;
-[Twitter/X](https://twitter.com/YOUR-TWITTER) &nbsp;•&nbsp;
-[Portfolio](https://your-portfolio.com) &nbsp;•&nbsp;
-[Email](mailto:your-email@example.com)
+### 🤖 Advanced RAG Pipeline
+![Python](https://img.shields.io/badge/-Python-00D9FF?style=flat&logo=python)
+![LangChain](https://img.shields.io/badge/-LangChain-00D9FF?style=flat)
+![Vector DB](https://img.shields.io/badge/-Vector%20DB-00D9FF?style=flat)
+
+Production-ready RAG system with semantic search, multi-modal embeddings, and real-time fact verification. Achieves 94% relevance accuracy on benchmark datasets.
+
+**[View Repository](https://github.com/YOUR_USERNAME/rag-pipeline)** • **[Live Demo](https://demo.example.com)**
+
+---
+
+### 🎨 Vision Transformer Fine-tuning
+![PyTorch](https://img.shields.io/badge/-PyTorch-00D9FF?style=flat&logo=pytorch)
+![Computer Vision](https://img.shields.io/badge/-CV-00D9FF?style=flat)
+![CUDA](https://img.shields.io/badge/-CUDA-00D9FF?style=flat)
+
+Custom ViT architecture for medical image classification. Fine-tuned on diverse datasets with advanced augmentation techniques. 96% accuracy on test set.
+
+**[View Repository](https://github.com/YOUR_USERNAME/vision-transformer)** • **[Paper](https://arxiv.org/)**
+
+---
+
+### 🚀 LLM Fine-tuning Framework
+![Transformers](https://img.shields.io/badge/-Transformers-00D9FF?style=flat)
+![FastAPI](https://img.shields.io/badge/-FastAPI-00D9FF?style=flat)
+![Quantization](https://img.shields.io/badge/-Quantization-00D9FF?style=flat)
+
+Lightweight framework for efficient LLM fine-tuning with LoRA, QLoRA, and 4-bit quantization support. Deploy smaller, faster models without sacrificing performance.
+
+**[View Repository](https://github.com/YOUR_USERNAME/llm-finetuner)** • **[Documentation](https://docs.example.com)**
+
+---
+
+### 📈 Time Series Forecasting with Deep Learning
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-00D9FF?style=flat&logo=tensorflow)
+![LSTM](https://img.shields.io/badge/-LSTM-00D9FF?style=flat)
+![Attention](https://img.shields.io/badge/-Attention-00D9FF?style=flat)
+
+Advanced attention-based LSTM model for multivariate time series prediction. Handles missing data and seasonality with 87% MAPE improvement over baselines.
+
+**[View Repository](https://github.com/YOUR_USERNAME/time-series-ai)**
 
 </div>
 
+---
 
+## 🌟 Key Achievements
 
-<a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-4A5568?style=flat-square" alt="Back to Top" /></a>
+- 🏆 Published **3+ papers** on machine learning optimization
+- 📚 Contributed to **15+ open-source AI projects**
+- 🤝 Built AI systems serving **100K+ users**
+- 📈 Reduced model inference time by **60%** through quantization
+- 🎓 Mentored **10+ junior engineers** in ML/AI
 
-<br/>
+---
+
+## 📚 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+- 🚀 [Optimizing LLM Inference: A Practical Guide](https://yourblog.com)
+- 🤖 [Understanding Attention Mechanisms in Transformers](https://yourblog.com)
+- 💡 [Building Production-Ready RAG Systems](https://yourblog.com)
+- 🎯 [Prompt Engineering Best Practices](https://yourblog.com)
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00D9FF?style=for-the-badge&logo=linkedin&logoColor=000)](https://linkedin.com/in/YOUR_USERNAME)
+[![Twitter](https://img.shields.io/badge/Twitter-00D9FF?style=for-the-badge&logo=twitter&logoColor=000)](https://twitter.com/YOUR_USERNAME)
+[![Email](https://img.shields.io/badge/Email-00D9FF?style=for-the-badge&logo=gmail&logoColor=000)](mailto:your.email@example.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=internet-explorer&logoColor=000)](https://yourportfolio.com)
+[![Dev.to](https://img.shields.io/badge/Dev.to-00D9FF?style=for-the-badge&logo=devdotto&logoColor=000)](https://dev.to/YOUR_USERNAME)
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+```python
+ai_engineer = {
+    "learning": ["Multimodal Models", "AI Agents", "Model Compression"],
+    "building": ["Production ML Systems", "RAG Applications"],
+    "exploring": ["Retrieval Augmented Generation", "Fine-tuning Strategies"],
+    "open_to": ["Collaborations", "Speaking Engagements", "Mentoring"]
+}
+```
+
+---
+
+## ⚡ Fun Facts
+
+- ⚙️ I automate things so much that I've automated my automation
+- 🧬 I think in vectors, dream in gradients
+- 🎮 Weekend warrior: gaming & experimenting with new AI papers
+- ☕ Powered by coffee and curiosity
+
+---
+
+<div align="center">
+
+### 💬 "AI is not about creating machines that think like humans. It's about creating tools that amplify human potential." - Me
+
+[![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=YOUR_USERNAME.YOUR_USERNAME&title=Profile%20Views&color=00D9FF&style=flat-square)](https://github.com/YOUR_USERNAME)
+
+**Let's build something amazing together! 🚀**
 
 </div>
